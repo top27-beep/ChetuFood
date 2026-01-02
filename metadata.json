@@ -1,0 +1,7 @@
+{
+  "name": "ChetuFood - Plataforma Neumórfica de Pedidos",
+  "description": "Una plataforma integral de pedidos para negocios locales en Chetumal, con interfaz neumórfica, gestión de negocios, clientes y repartidores, enfocada en suscripciones fijas y cero comisiones.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
